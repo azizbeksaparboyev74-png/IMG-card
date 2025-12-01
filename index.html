@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./style.css">
+    <title>Product cards qo'shish</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <form id="productForm">
+            <h3>Enter product details and create</h3>
+
+            <label>Title</label>
+            <input type="text" id="title" placeholder="Enter title" required />
+
+            <label>Brand</label>
+            <input type="text" id="brand" placeholder="Enter Brand" required />
+
+            <label>Price</label>
+            <input type="text" id="price" placeholder="Enter Price" required />
+
+            <label>Image Url</label>
+            <input type="url" id="imageUrl" placeholder="Enter image url" required />
+
+            <button type="submit">Add product</button>
+        </form>
+        
+        <div type="products" id="productsContainer"></div>
+    </div>
+
+    <script src="./money.js"></script>
+</body>
+
+</html>
